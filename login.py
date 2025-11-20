@@ -30,4 +30,4 @@ def login_window(master, correct_password):
             password_var.set("")
 
     Button(pw_window, text="Submit", command=check_password, font=("Arial", 12)).pack(pady=5)
-    
+        

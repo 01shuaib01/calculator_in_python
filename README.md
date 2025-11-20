@@ -27,6 +27,17 @@ This project uses:
 
 ---
 
+# ScreenShot of Project
+## Password Window
+<img width="312" height="160" alt="Screenshot 2025-11-20 223909" src="https://github.com/user-attachments/assets/aac9629f-bdd8-4b87-83d0-ef55f9fd6a07" />
+
+
+## Calculator UI
+<img width="330" height="326" alt="Screenshot 2025-11-20 224003" src="https://github.com/user-attachments/assets/de59505b-d218-4c5d-84b3-3ce3ae38dd35" />
+
+
+
+
 ## 🤝 How to Contribute
 
 Contributions are welcome and appreciated!  

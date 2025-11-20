@@ -2,17 +2,21 @@ from tkinter import *
 import getpass
 import pyttsx3
 import re
+import login
 
 shall = Tk()
 shall.title('Calculator')
 shall.geometry('324x284')
 shall.resizable(0, 0)
+shall.configure(bg='#000')
 print()
 pyttsx3.speak("Hello I am Shuaib")
 pyttsx3.speak("Welcome to my Calculator")
 pyttsx3.speak("Enter your password")
 inpass = getpass.getpass ("Enter your password :")
 apass = "shuaib"
+
+login.login_window(shall, "shuaib")  # "shuaib" is the password
 
 if inpass!=apass:
     pyttsx3.speak("Incorrect Password Try Again ")
